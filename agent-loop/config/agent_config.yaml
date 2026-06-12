@@ -1,0 +1,16 @@
+# Agent Loop Configuration
+
+model: claude-sonnet-4-6       # Model used for plan and prompt steps
+max_tokens: 4096               # Max output tokens per Claude call
+verbose: true                  # Print step-by-step output
+
+# Workspace layout (relative to workspaces/<project>/)
+paths:
+  task_queue:      queue/TASK_QUEUE.md
+  completed:       queue/COMPLETED.md
+  blocked:         queue/BLOCKED.md
+  latest_prompt:   prompts/LATEST_PROMPT.md
+  latest_review:   reviews/LATEST_REVIEW.md
+  project_context: context/PROJECT_CONTEXT.md
+  current_state:   context/CURRENT_STATE.md
+  review_checklist: reviews/REVIEW_CHECKLIST.md

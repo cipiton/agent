@@ -1,0 +1,16 @@
+# Workspaces (project-specific, not tracked)
+workspaces/tutor/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Env
+.env
+
+# OS
+.DS_Store

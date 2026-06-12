@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(cp -r /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop-scaffold/context /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop/workspaces/_template/context)",
+      "Bash(cp -r /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop-scaffold/queue /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop/workspaces/_template/queue)",
+      "Bash(cp -r /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop-scaffold/prompts /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop/workspaces/_template/prompts)",
+      "Bash(cp -r /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop-scaffold/reviews /Users/cploy/Documents/Workspace/agentdeveloper/agent-loop/workspaces/_template/reviews)"
+    ]
+  }
+}
